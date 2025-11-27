@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registration Form</title>
+<link rel="stylesheet" href="formcss.css">
+</head>
+<body>
+  <div class="wrap">
+    <form id="myform" novalidate>
+      <h2>Create an account</h2>
+      <p class="lead">Fill the fields below and submit. Errors will show inline.</p>
+
+      <div class="row" style="margin-bottom:6px">
+        <div class="two">
+          <label for="name">First name</label>
+          <input type="text" id="name" name="name" placeholder="John">
+          <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="two">
+          <label for="lname">Last name</label>
+          <input type="text" id="lname" name="lname" placeholder="Doe" required>
+          <span class="error" id="lnameError"></span>
+        </div>
+      </div>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com">
+      <span class="error" id="emailError"></span>
+
+     
+        <label for="phone">Phone Number</label>
+    <input type="text" id="phone" name="phone" placeholder="9876543210">
+    <span class="error" id="phoneError"></span>
+
+      <div class="row" style="margin-top:8px">
+
+         
+        <div class="two">
+          <label for="passw">Password</label>
+          <input type="password" id="passw" name="password" placeholder="At least 8 characters">
+          <span class="error" id="passerror"></span>
+        </div>
+
+        <div class="two">
+          <label for="conpass">Confirm Password</label>
+          <input type="password" id="conpass" name="confirmPassword" placeholder="Repeat password">
+          <span class="error" id="conpasserr"></span>
+        </div>
+      </div>
+
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age" min="1" max="120" placeholder="18">
+      <span class="error" id="ageError"></span>
+
+      <label>Gender</label>
+      <div class="choices" role="radiogroup" aria-labelledby="genderLabel">
+        <label><input type="radio" name="gender" value="Male"> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+        <label><input type="radio" name="gender" value="Other"> Other</label>
+      </div>
+      <span class="error" id="genderError"></span>
+
+      <label for="address" style="margin-top:10px">Address</label>
+      <textarea id="address" name="address" placeholder="Street, city, state..."></textarea>
+      <span class="error" id="addressError"></span>
+
+      <label style="margin-top:10px">What you like the most</label>
+      <div class="choices" style="margin-bottom:2px">
+        <label><input type="checkbox" name="wylike" value="Coding"> Coding</label>
+        <label><input type="checkbox" name="wylike" value="Sleeping"> Sleeping</label>
+        <label><input type="checkbox" name="wylike" value="Gaming"> Gaming</label>
+        <label><input type="checkbox" name="wylike" value="Cooking"> Cooking</label>
+        <label><input type="checkbox" name="wylike" value="Dancing"> Dancing</label>
+        <label><input type="checkbox" name="wylike" value="Other"> Other</label>
+      </div>
+      <span class="error" id="wylikeError"></span>
+
+      <button type="submit" class="btn">Submit</button>
+
+      <div id="resultMessage" aria-live="polite"></div>
+      <div id="feedback" class="msg"> </div>
+    </form>
+  </div>
+
+  
+
+ 
+
+
+<script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "BykK_nv3t0ddUxEfe",
+      });
+   })();
+</script>
+<script src="formjs.js"></script>
+
+
+
+
+
+</body>
+</html>
